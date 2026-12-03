@@ -4,8 +4,19 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="theme-color" content="#f6f9f7" />
-    <link rel="icon" type="image/png" href="/favicon.png" />
+    <link rel="icon" type="image/png" sizes="96x96" href="/favicon.png" />
+    <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48x48.png" />
+    <link rel="shortcut icon" href="/favicon-48x48.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
     <meta name="description" content="NoqtaCode تبني حلولًا رقمية وتجارب تقنية تساعد المشاريع على التواصل والنمو، من المواقع إلى المنصات والتكاملات." />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="NoqtaCode — حلول رقمية تصنع الفرق" />
+    <meta property="og:description" content="NoqtaCode تبني حلولًا رقمية وتجارب تقنية تساعد المشاريع على التواصل والنمو، من المواقع إلى المنصات والتكاملات." />
+    <meta property="og:image" content="/apple-touch-icon.png" />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="NoqtaCode — حلول رقمية تصنع الفرق" />
+    <meta name="twitter:description" content="NoqtaCode تبني حلولًا رقمية وتجارب تقنية تساعد المشاريع على التواصل والنمو، من المواقع إلى المنصات والتكاملات." />
+    <meta name="twitter:image" content="/apple-touch-icon.png" />
     <title>NoqtaCode — حلول رقمية تصنع الفرق</title>
     <script>
       (function() {
@@ -14,7 +25,7 @@
           var theme = saved === 'dark' ? 'dark' : 'light';
           document.documentElement.dataset.theme = theme;
           var meta = document.querySelector('meta[name="theme-color"]');
-          if (meta) meta.setAttribute('content', theme === 'light' ? '#f6f9f7' : '#141817');
+          if (meta) meta.setAttribute('content', theme === 'light' ? '#f6f9f7' : '#262b29');
         } catch (e) {}
       })();
     </script>

@@ -30,7 +30,7 @@ export function SiteLayout() {
 
   useEffect(() => {
     document.documentElement.dataset.theme = theme
-    document.querySelector('meta[name="theme-color"]')?.setAttribute('content', theme === 'light' ? '#f6f9f7' : '#141817')
+    document.querySelector('meta[name="theme-color"]')?.setAttribute('content', theme === 'light' ? '#f6f9f7' : '#262b29')
     window.localStorage.setItem('noqtacode-theme', theme)
   }, [theme])
   useEffect(() => {
