@@ -14,7 +14,7 @@ const links = [
 
 export function Brand({ light = false }: { light?: boolean }) {
   return <Link className={`brand ${light ? 'brand-light' : ''}`} to="/" aria-label="NoqtaCode — الرئيسية">
-    <span className="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="m5 4 8 8-8 8" /><rect x="15" y="14" width="5" height="5" rx=".7" /></svg></span>
+    <span className="brand-mark" aria-hidden="true"><img src="/logo.png" alt="" /></span>
     <span className="brand-word">Noqta<span>Code</span></span>
   </Link>
 }
@@ -30,7 +30,7 @@ export function SiteLayout() {
 
   useEffect(() => {
     document.documentElement.dataset.theme = theme
-    document.querySelector('meta[name="theme-color"]')?.setAttribute('content', theme === 'light' ? '#f6f9f7' : '#090d0b')
+    document.querySelector('meta[name="theme-color"]')?.setAttribute('content', theme === 'light' ? '#f6f9f7' : '#141817')
     window.localStorage.setItem('noqtacode-theme', theme)
   }, [theme])
   useEffect(() => {
