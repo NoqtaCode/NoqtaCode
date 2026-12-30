@@ -1,5 +1,19 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
+  "redirects": [
+    {
+      "source": "/admin",
+      "has": [{ "type": "host", "value": "www\\.noqtacode\\.com" }],
+      "destination": "https://os.noqtacode.com",
+      "statusCode": 307
+    },
+    {
+      "source": "/admin/:path*",
+      "has": [{ "type": "host", "value": "www\\.noqtacode\\.com" }],
+      "destination": "https://os.noqtacode.com/:path*",
+      "statusCode": 307
+    }
+  ],
   "rewrites": [
     {
       "source": "/(.*)",
