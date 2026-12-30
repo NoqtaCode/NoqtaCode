@@ -4,13 +4,13 @@
     {
       "source": "/admin",
       "has": [{ "type": "host", "value": "www\\.noqtacode\\.com" }],
-      "destination": "https://os.noqtacode.com",
+      "destination": "https://noqtacode-os.vercel.app",
       "statusCode": 307
     },
     {
       "source": "/admin/:path*",
       "has": [{ "type": "host", "value": "www\\.noqtacode\\.com" }],
-      "destination": "https://os.noqtacode.com/:path*",
+      "destination": "https://noqtacode-os.vercel.app/:path*",
       "statusCode": 307
     }
   ],
